@@ -3,7 +3,7 @@
 **Full Stack Developer · React · Node.js · MongoDB · Applied AI**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tammineni-saritha/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=globe&logoColor=white)](https://sarithaportfolio.vercel.app/)
+[![Portfolio](https://sarithatammineni.vercel.app//)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tamminenisarithachowdary@gmail.com)
 
 ---
@@ -16,7 +16,7 @@ At **SoLe.Ai**, I worked as a Full Stack Developer Intern, where I designed and 
 
 Beyond work, I build projects that solve practical problems, from budget tracking and fleet operations to agricultural advisory and proposal evaluation. I care about readable code, sensible architecture, and interfaces that are simple to use. I learn best by building and deploying real applications, and I'm currently deepening my knowledge of system design, cloud infrastructure, containers, and large language models.
 
-You can see more of my work in my [portfolio](https://sarithaportfolio.vercel.app/).
+You can see more of my work in my [portfolio](https://sarithatammineni.vercel.app/).
 
 ---
 
@@ -89,4 +89,4 @@ I'm focused on the skills that take a project from "works on my machine" to reli
 
 I'm open to Full Stack Development, AI/ML, and Software Engineering roles, and always happy to talk about new projects and ideas.
 
-[LinkedIn](https://www.linkedin.com/in/tammineni-saritha/) · [Portfolio](https://sarithaportfolio.vercel.app/) · [Email](mailto:tamminenisarithachowdary@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/tammineni-saritha/) · [Portfolio](https://sarithatammineni.vercel.app/) · [Email](mailto:tamminenisarithachowdary@gmail.com)
