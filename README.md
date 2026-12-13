@@ -7,7 +7,7 @@
 I build end-to-end web applications and practical AI-powered solutions.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tammineni-saritha/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-FF6B6B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sarithatammineni.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=globe&logoColor=white)](https://sarithatammineni.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tamminenisarithachowdary@gmail.com)
 
 </div>
